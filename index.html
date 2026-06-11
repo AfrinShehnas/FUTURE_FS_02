@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini CRM</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="topbar">
+    <h1>📊 Mini CRM</h1>
+    <button onclick="toggleTheme()">🌙 Toggle Mode</button>
+  </div>
+
+  <div class="form">
+    <input id="name" placeholder="Client Name">
+    <input id="email" placeholder="Client Email">
+    <button onclick="addLead()">Add</button>
+  </div>
+
+  <div class="stats">
+    <div>Total: <span id="total">0</span></div>
+    <div>New: <span id="new">0</span></div>
+    <div>Contacted: <span id="contacted">0</span></div>
+    <div>Converted: <span id="converted">0</span></div>
+  </div>
+
+  <canvas id="chart"></canvas>
+
+  <div id="leads" class="grid"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
